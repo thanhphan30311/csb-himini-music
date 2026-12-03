@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "catalog_id": "csb-himini-music",
-  "revision": 1,
+  "revision": 2,
   "tracks": [
     {
       "id": "usuan1400037",
@@ -11,7 +11,10 @@
       "tags": [
         "vui vẻ",
         "nhạc nền",
-        "carefree"
+        "carefree",
+        "Carefree Kevin Markless",
+        "Giai điệu một",
+        "Giai điệu 1"
       ],
       "kind": "direct_mp3",
       "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Carefree.mp3",
@@ -29,7 +32,9 @@
       "tags": [
         "vui nhộn",
         "nhạc nền",
-        "monkeys"
+        "monkeys",
+        "Giai điệu hai",
+        "Giai điệu 2"
       ],
       "kind": "direct_mp3",
       "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Monkeys%20Spinning%20Monkeys.mp3",
@@ -47,7 +52,11 @@
       "tags": [
         "thư giãn",
         "piano",
-        "nhạc nhẹ"
+        "nhạc nhẹ",
+        "Dreamculture",
+        "Mobi Dream Culture",
+        "Giai điệu ba",
+        "Giai điệu 3"
       ],
       "kind": "direct_mp3",
       "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Dream%20Culture.mp3",
@@ -65,7 +74,10 @@
       "tags": [
         "jazz",
         "nhạc nền",
-        "hòa tấu"
+        "hòa tấu",
+        "Local 4 Recast",
+        "Giai điệu bốn",
+        "Giai điệu 4"
       ],
       "kind": "direct_mp3",
       "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Local%20Forecast.mp3",
