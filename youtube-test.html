@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; connect-src https://www.googleapis.com; base-uri 'none'; form-action 'none'">
+<title>CSB Hi Mini - YouTube API Test</title>
+<style>
+:root{color-scheme:dark;font-family:system-ui,sans-serif;background:#0b1017;color:#e9f3fa}*{box-sizing:border-box}body{margin:0}main{max-width:850px;margin:36px auto;padding:0 20px}header{border-bottom:1px solid #293e4a;margin-bottom:24px;padding-bottom:15px}small,.muted{color:#a1b9c7}header small{color:#47dff4;font-weight:700;letter-spacing:.08em}h1{margin:8px 0}p{line-height:1.55}section,article{background:#111c26;border:1px solid #293e4a;border-radius:12px;padding:18px;margin:12px 0}label{display:block;font-weight:600;margin:14px 0 6px}input,button{font:inherit;border-radius:8px;border:1px solid #3d5768;padding:12px}input{width:100%;background:#091219;color:#fff}button{cursor:pointer;background:#146078;color:white;font-weight:650;margin:14px 8px 0 0}button.secondary{background:#192c38}button:disabled{opacity:.5;cursor:wait}a{color:#53d9f5}#status{white-space:pre-wrap;overflow-wrap:anywhere}.good{color:#66edb6}.bad{color:#ff9c9c}article h3{font-size:1rem;margin:0 0 6px}article p{margin:4px 0 9px}.warning{color:#ffd083}
+</style>
+</head>
+<body><main>
+<header><small>CSB HI MINI / V32B.1</small><h1>YouTube API Test</h1><p class="muted">Kiểm tra tìm kiếm nhạc công khai qua YouTube Data API v3. Không cần máy chủ riêng.</p><a href="./">Quay lại Music Catalog</a></header>
+<section><p id="originStatus"></p><form id="searchForm" autocomplete="off">
+<label for="key">YouTube API Key</label><input id="key" type="password" autocomplete="off" spellcheck="false" required placeholder="Nhập key từ Google Cloud">
+<p class="muted">Key chỉ được gửi đến API Google khi bạn bấm kiểm thử. Trang không ghi key vào GitHub, localStorage hoặc log kết quả.</p>
+<label for="query">Tên bài hát hoặc ca sĩ</label><input id="query" maxlength="200" value="Kiếp đỏ đen Duy Mạnh" required>
+<button id="run" type="submit">Kiểm thử tìm kiếm</button><button class="secondary" id="clear" type="button">Xóa API Key</button></form>
+<p id="status" role="status" aria-live="polite">Chưa kiểm thử.</p>
+<p class="muted">Mỗi lần bấm tìm kiếm sử dụng quota YouTube của dự án. Không tự động tìm kiếm lại. Kết quả chỉ dùng để tìm video, không cung cấp MP3 cho robot.</p></section>
+<section><h2>Kết quả tìm kiếm</h2><div id="results"></div></section>
+</main>
+<script>
+'use strict';
+const el = id => document.getElementById(id);
+const allowed = location.origin === 'https://thanhphan30311.github.io';
+el('originStatus').textContent = allowed ? 'Website origin: PASS' : 'Hãy mở trang này từ https://thanhphan30311.github.io/csb-himini-music/youtube-test.html sau khi upload.';
+el('originStatus').className = allowed ? 'good' : 'warning';
+el('run').disabled = !allowed;
+el('clear').addEventListener('click', () => { el('key').value = ''; });
+function textStatus(message, ok) { el('status').textContent = message; el('status').className = ok ? 'good' : 'bad'; }
+function addResult(item) {
+  const id = item?.id?.videoId;
+  if (typeof id !== 'string' || !/^[A-Za-z0-9_-]{11}$/.test(id)) return false;
+  const card = document.createElement('article');
+  const title = document.createElement('h3'); title.textContent = item.snippet?.title || '(Không có tiêu đề)';
+  const channel = document.createElement('p'); channel.className='muted'; channel.textContent = (item.snippet?.channelTitle || '') + ' · Video ID: ' + id;
+  const link = document.createElement('a'); link.href = 'https://www.youtube.com/watch?v=' + id; link.target = '_blank'; link.rel = 'noopener noreferrer'; link.textContent = 'Mở trên YouTube';
+  card.append(title, channel, link); el('results').append(card); return true;
+}
+el('searchForm').addEventListener('submit', async event => {
+  event.preventDefault(); if (!allowed || el('run').disabled) return;
+  const key = el('key').value.trim(), query = el('query').value.trim();
+  if (!key || !query) { textStatus('Nhập API Key và tên bài hát.', false); return; }
+  el('run').disabled = true; el('results').replaceChildren(); el('status').textContent = 'Đang gọi YouTube Data API v3...'; el('status').className = 'muted';
+  const controller = new AbortController(); const timer = setTimeout(() => controller.abort(), 20000);
+  try {
+    const params = new URLSearchParams({part:'snippet',type:'video',maxResults:'5',regionCode:'VN',q:query,key});
+    const response = await fetch('https://www.googleapis.com/youtube/v3/search?' + params, {referrerPolicy:'strict-origin-when-cross-origin',credentials:'omit',cache:'no-store',redirect:'error',signal:controller.signal});
+    const data = await response.json();
+    if (!response.ok) {
+      const reason = String(data.error?.errors?.[0]?.reason || data.error?.status || 'unknown');
+      textStatus('HTTP STATUS: ' + response.status + '\nAPI ERROR: ' + (/^[A-Za-z0-9_]{1,100}$/.test(reason) ? reason : 'unknown') + '\nYOUTUBE API TEST FAIL', false); return;
+    }
+    if (!Array.isArray(data.items)) { textStatus('HTTP STATUS: ' + response.status + '\nINVALID RESPONSE', false); return; }
+    const count = data.items.filter(addResult).length;
+    textStatus('HTTP STATUS: ' + response.status + '\nRESULTS: ' + count + '\nYOUTUBE API TEST PASS', true);
+  } catch (error) { textStatus(error.name === 'AbortError' ? 'TIMEOUT: Không nhận được phản hồi trong 20 giây.' : 'NETWORK ERROR: Kiểm tra kết nối mạng và cấu hình API.', false); }
+  finally { clearTimeout(timer); el('run').disabled = false; }
+});
+</script>
+</body></html>
