@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "requests": [
+    {
+      "title": "Kiếp đỏ đen",
+      "artist": "Duy Mạnh",
+      "status": "pending_source"
+    },
+    {
+      "title": "Tình đơn phương",
+      "artist": "Lam Trường",
+      "status": "pending_source"
+    },
+    {
+      "title": "Nơi ấy con tim về",
+      "artist": "Hồ Quang Hiếu",
+      "status": "pending_source"
+    },
+    {
+      "title": "Nơi này có anh",
+      "artist": "Sơn Tùng M-TP",
+      "status": "pending_source"
+    }
+  ]
+}

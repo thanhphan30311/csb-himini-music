@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "catalog_id": "csb-himini-music",
+  "revision": 1,
+  "tracks": [
+    {
+      "id": "usuan1400037",
+      "title": "Carefree",
+      "artist": "Kevin MacLeod",
+      "genre": "Hòa tấu",
+      "tags": [
+        "vui vẻ",
+        "nhạc nền",
+        "carefree"
+      ],
+      "kind": "direct_mp3",
+      "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Carefree.mp3",
+      "source_url": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1400037",
+      "license": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "credit": "Carefree - Kevin MacLeod (incompetech.com); CC BY 4.0; unchanged recording.",
+      "duration_seconds": null
+    },
+    {
+      "id": "usuan1400011",
+      "title": "Monkeys Spinning Monkeys",
+      "artist": "Kevin MacLeod",
+      "genre": "Hòa tấu",
+      "tags": [
+        "vui nhộn",
+        "nhạc nền",
+        "monkeys"
+      ],
+      "kind": "direct_mp3",
+      "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Monkeys%20Spinning%20Monkeys.mp3",
+      "source_url": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1400011",
+      "license": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "credit": "Monkeys Spinning Monkeys - Kevin MacLeod (incompetech.com); CC BY 4.0; unchanged recording.",
+      "duration_seconds": 125
+    },
+    {
+      "id": "usuan1300046",
+      "title": "Dream Culture",
+      "artist": "Kevin MacLeod",
+      "genre": "Piano",
+      "tags": [
+        "thư giãn",
+        "piano",
+        "nhạc nhẹ"
+      ],
+      "kind": "direct_mp3",
+      "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Dream%20Culture.mp3",
+      "source_url": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1300046",
+      "license": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "credit": "Dream Culture - Kevin MacLeod (incompetech.com); CC BY 4.0; unchanged recording.",
+      "duration_seconds": 214
+    },
+    {
+      "id": "usuan1300010",
+      "title": "Local Forecast",
+      "artist": "Kevin MacLeod",
+      "genre": "Jazz",
+      "tags": [
+        "jazz",
+        "nhạc nền",
+        "hòa tấu"
+      ],
+      "kind": "direct_mp3",
+      "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Local%20Forecast.mp3",
+      "source_url": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1300010",
+      "license": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "credit": "Local Forecast - Kevin MacLeod (incompetech.com); CC BY 4.0; unchanged recording.",
+      "duration_seconds": 165
+    }
+  ]
+}
