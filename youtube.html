@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; connect-src https://www.googleapis.com; img-src https://i.ytimg.com; frame-src https://www.youtube.com; base-uri 'none'; form-action 'none'">
+<title>CSB Hi Mini | YouTube Music Discovery</title>
+<style>
+:root{color-scheme:dark;--bg:#080d12;--panel:#101923;--line:#263b49;--txt:#e6f3f8;--muted:#a3b9c8;--cyan:#45dcf5;--green:#62e6b4;--red:#ff9696;font:15px/1.55 system-ui,sans-serif;background:var(--bg);color:var(--txt)}*{box-sizing:border-box}body{margin:0}main{max-width:1080px;margin:auto;padding:26px 18px 55px}header{border-bottom:1px solid var(--line);padding-bottom:20px;margin-bottom:20px}.eyebrow{font-size:12px;letter-spacing:.13em;color:var(--cyan);font-weight:700}h1{font-size:clamp(26px,5vw,40px);letter-spacing:-.035em;margin:6px 0}h2{font-size:20px;margin:0 0 12px}h3{font-size:16px;line-height:1.4;margin:0 0 5px}p{margin:6px 0 12px}small,.muted{color:var(--muted)}a{color:var(--cyan);overflow-wrap:anywhere}.panel{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:18px;margin:14px 0}.toolbar{display:flex;flex-wrap:wrap;align-items:center;gap:10px}.nav a,button,.action{display:inline-block;border:1px solid #3b5665;border-radius:8px;background:#091219;padding:10px 13px;text-decoration:none;color:var(--txt);font:inherit}button{cursor:pointer}.primary,.nav [aria-current]{background:#113c48;border-color:#23758b;color:#defbff}button:disabled{opacity:.5;cursor:not-allowed}button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid var(--cyan);outline-offset:2px}label{display:block;font-weight:650;margin:12px 0 5px}input,select{font:inherit;color:var(--txt);background:#091219;border:1px solid #3b5665;border-radius:8px;padding:11px 12px;width:100%;min-width:0}.check{display:flex;align-items:flex-start;gap:9px;font-weight:400}.check input{width:auto;flex:none;margin-top:5px}.filters{display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px;margin-bottom:12px}.grow{flex:1;min-width:180px}.good{color:var(--green)}.bad{color:var(--red)}#status,#playerStatus{white-space:pre-wrap;overflow-wrap:anywhere}.results{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.result{border:1px solid var(--line);border-radius:12px;padding:14px;min-width:0;display:flex;flex-direction:column;gap:8px}.result img{display:block;width:100%;aspect-ratio:16/9;object-fit:contain;background:#070b10;border-radius:7px}.result .toolbar{margin-top:auto}.result h3,.result p{overflow-wrap:anywhere}.source{color:#ff9c9c;font-size:12px;font-weight:700}.video{width:100%;aspect-ratio:16/9;min-height:200px;border:0;background:#000}.player{max-width:860px;margin:0 auto}#playerTitle{overflow-wrap:anywhere}.notice{border-left:3px solid var(--cyan);padding:0 0 0 12px}.note{font-size:13px;color:var(--muted)}footer{margin-top:25px;border-top:1px solid var(--line);padding-top:15px}[hidden]{display:none!important}details summary{cursor:pointer;color:var(--cyan)}@media(max-width:680px){.results,.filters{grid-template-columns:1fr}main{padding:18px 12px 40px}.panel{padding:14px}.video{min-height:200px}.toolbar button,.toolbar a{white-space:normal}}
+</style>
+</head>
+<body><main>
+<header>
+<div class="eyebrow">CSB HI MINI / V32B.2</div>
+<h1>YouTube Music Discovery</h1>
+<p class="muted">Tìm bài hát và ca sĩ trên YouTube. Phát video chính thức trên trình duyệt, không cần máy chủ riêng.</p>
+<nav class="toolbar nav" aria-label="Nguồn nhạc"><a href="./">Thư viện MP3 cho Mini</a><a href="youtube.html" aria-current="page">YouTube</a></nav>
+</header>
+<section class="panel" aria-labelledby="privacyTitle">
+<h2 id="privacyTitle">Điều khoản và quyền riêng tư</h2>
+<p class="note">Trang sử dụng YouTube API Services. Khi sử dụng tính năng này, bạn đồng ý tuân thủ <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener noreferrer">Điều khoản YouTube</a>. Xem <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Chính sách quyền riêng tư của Google</a>.</p>
+<details id="privacy"><summary>Chính sách dữ liệu của CSB Music Discovery</summary>
+<p class="note">Khi bạn bấm tìm, trình duyệt gửi API Key, từ khóa và bộ lọc tới Google để truy xuất dữ liệu video công khai. Trang hiển thị tiêu đề, kênh, ảnh thu nhỏ, ngày đăng, thời lượng, lượt xem và trạng thái cho phép nhúng. Không có đăng nhập OAuth, không truy cập tài khoản YouTube cá nhân. Trang không ghi API Key, lịch sử hay kết quả vào GitHub, localStorage hoặc máy chủ riêng; dữ liệu chỉ giữ trong bộ nhớ của trang. Các máy chủ Google, YouTube và GitHub có thể nhận thông tin kết nối (IP, trình duyệt, referrer, cookie theo dịch vụ của họ). Ảnh thu nhỏ được tải từ YouTube. Khi mở video nhúng, YouTube có thể nhận dữ liệu sử dụng và phát video/quảng cáo theo chính sách của YouTube. Bạn có thể xóa dữ liệu trang bằng nút Xóa phiên hoặc đóng trang. Nguồn video YouTube không được chuyển thành MP3 hay đưa vào catalog của robot. Nếu cần liên hệ về trang, sử dụng repository <a href="https://github.com/thanhphan30311/csb-himini-music" target="_blank" rel="noopener noreferrer">csb-himini-music</a>.</p>
+</details>
+<label class="check"><input id="consent" type="checkbox"> <span>Tôi đã đọc và đồng ý điều khoản, chính sách dữ liệu ở trên.</span></label>
+</section>
+<section class="panel" aria-labelledby="searchTitle">
+<h2 id="searchTitle">Tìm kiếm nhạc Việt Nam</h2>
+<p id="originStatus" role="status"></p>
+<form id="searchForm" autocomplete="off">
+<label for="key">YouTube API Key</label>
+<input id="key" type="password" maxlength="160" autocomplete="off" spellcheck="false" placeholder="Nhập API Key đã giới hạn website và YouTube Data API v3" required disabled>
+<p class="note">Không dán key vào repository hoặc gửi qua chat. Key vẫn có thể được thấy trong DevTools của trình duyệt đang sử dụng.</p>
+<label for="query">Bài hát / ca sĩ / thể loại</label>
+<input id="query" maxlength="200" value="Kiếp đỏ đen Duy Mạnh" required disabled>
+<div class="filters">
+<div><label for="order">Sắp xếp theo YouTube</label><select id="order" disabled><option value="relevance">Liên quan nhất</option><option value="viewCount">Nhiều lượt xem</option><option value="date">Mới đăng</option></select></div>
+<div><label for="duration">Thời lượng</label><select id="duration" disabled><option value="any">Tất cả</option><option value="short">Dưới 4 phút</option><option value="medium">4–20 phút</option><option value="long">Trên 20 phút</option></select></div>
+<div><label for="category">Danh mục</label><select id="category" disabled><option value="all">Mọi video</option><option value="music">Music (YouTube)</option></select></div>
+</div>
+<div class="toolbar"><button type="submit" class="primary" id="search" disabled>Tìm trên YouTube</button><button type="button" id="clear">Xóa phiên / API Key</button><span class="note" id="quota">Lượt tìm phiên này: 0</span></div>
+<p id="status" role="status" aria-live="polite">Đồng ý điều khoản để sử dụng.</p>
+</form>
+<p class="note notice">Mỗi lần bấm tìm hoặc trang tiếp theo sử dụng quota tìm kiếm của Google, cộng một yêu cầu đọc thông tin video nếu có kết quả. Không tìm tự động, không tự thử lại khi hết quota. Số lượt ở đây chỉ là bộ đếm của trang, không phải quota còn lại của project.</p>
+</section>
+<section id="playerPanel" class="panel" hidden aria-labelledby="playerTitle">
+<div class="toolbar"><h2 id="playerTitle" class="grow">YouTube Player</h2><button id="closePlayer" type="button">Đóng video</button></div>
+<p id="playerStatus" class="note">Nguồn: YouTube. Bấm Play trong trình phát để xem.</p>
+<div id="player" class="player"></div>
+<p><a id="watchLink" target="_blank" rel="noopener noreferrer">Mở video trên YouTube nếu không phát được ở đây</a></p>
+</section>
+<section class="panel" aria-labelledby="resultsTitle">
+<div class="toolbar"><h2 id="resultsTitle" class="grow">Kết quả YouTube</h2><span class="source">Nguồn: YouTube</span></div>
+<p id="resultInfo" class="muted">Chưa tìm kiếm.</p>
+<div id="results" class="results"></div>
+<div class="toolbar" style="margin-top:14px"><button id="prev" type="button" disabled>Trang trước</button><button id="next" type="button" disabled>Trang tiếp theo</button></div>
+</section>
+<footer class="note"><strong>Phân biệt hai thư viện:</strong> MP3 từ catalog.json có thể được Mini phát sau khi firmware tương thích. Kết quả ở trang YouTube chỉ phát bằng trình phát video chính thức trên điện thoại hoặc máy tính. Không tải, tách âm thanh, gửi luồng YouTube cho Mini, hoặc thay đổi catalog.json.</footer>
+</main>
+<script>
+'use strict';
+const $=id=>document.getElementById(id);
+const allowed=location.origin==='https://thanhphan30311.github.io' && location.pathname==='/csb-himini-music/youtube.html';
+const idOK=id=>typeof id==='string' && /^[A-Za-z0-9_-]{11}$/.test(id);
+const fields=['key','query','order','duration','category'];
+let busy=false,seq=0,controller=null,calls=0,sessionSearch=null,prevToken='',nextToken='';
+const status=(s,cls='muted')=>{$('status').textContent=s;$('status').className=cls;};
+function enabled(){return allowed && $('consent').checked;}
+function refresh(){const on=enabled();for(const name of fields) $(name).disabled=!on || busy;$('search').disabled=!on||busy;$('prev').disabled=!on||busy||!prevToken;$('next').disabled=!on||busy||!nextToken;}
+function stopPlayer(){$('player').replaceChildren();$('playerPanel').hidden=true;$('watchLink').removeAttribute('href');}
+function reset(){seq++;controller?.abort();controller=null;busy=false;sessionSearch=null;prevToken=nextToken='';$('key').value='';stopPlayer();$('results').replaceChildren();$('resultInfo').textContent='Chưa tìm kiếm.';status(enabled()?'Đã xóa API Key và dữ liệu tìm kiếm của phiên.':'Đồng ý điều khoản để sử dụng.');refresh();}
+$('originStatus').textContent=allowed?'Website origin: PASS':'Hãy mở trang tại https://thanhphan30311.github.io/csb-himini-music/youtube.html';
+$('originStatus').className=allowed?'good':'bad';
+$('consent').onchange=()=>{if(!$('consent').checked) reset();else {status('Nhập key, chọn bài hát và bấm tìm.');refresh();}};
+$('clear').onclick=reset;$('closePlayer').onclick=stopPlayer;
+document.addEventListener('visibilitychange',()=>{if(document.hidden) stopPlayer();});
+window.addEventListener('pagehide',()=>reset());
+function thumbURL(raw){try{const u=new URL(raw);return u.protocol==='https:'&&u.hostname==='i.ytimg.com'&&!u.username&&!u.password?u.href:null;}catch{return null;}}
+function formatDuration(s){const m=typeof s==='string'&&/^P(?:(\d+)D)?(?:T(?:(\d+)H)?(?:(\d+)M)?(?:(\d+)S)?)?$/.exec(s);if(!m||!m.slice(1).some(Boolean))return '—';const t=Number(m[1]||0)*86400+Number(m[2]||0)*3600+Number(m[3]||0)*60+Number(m[4]||0);if(!Number.isSafeInteger(t))return '—';const h=Math.floor(t/3600),mm=Math.floor(t%3600/60),ss=String(t%60).padStart(2,'0');return h?h+':'+String(mm).padStart(2,'0')+':'+ss:mm+':'+ss;}
+function formatViews(s){if(typeof s!=='string'||!/^\d{1,30}$/.test(s))return '—';return BigInt(s).toLocaleString('vi-VN');}
+function getText(v,fallback=''){return typeof v==='string'?v.slice(0,500):fallback;}
+function errorText(e){if(e.name==='AbortError')return 'TIMEOUT hoặc yêu cầu đã bị hủy.';const reason=e.reason||'';if(['quotaExceeded','dailyLimitExceeded','rateLimitExceeded','userRateLimitExceeded'].includes(reason))return 'Đã chạm giới hạn quota của YouTube. Không tự động thử lại.';if(e.http===403)return 'HTTP 403 – kiểm tra YouTube Data API v3, giới hạn website/API hoặc quota ('+reason+').';if(e.http===400)return 'HTTP 400 – kiểm tra API Key và tham số ('+reason+').';if(e.http)return 'HTTP '+e.http+' – '+reason;return 'Lỗi mạng hoặc dữ liệu phản hồi không hợp lệ.';}
+async function api(endpoint,params,key,signal){if(!['search','videos'].includes(endpoint))throw Error('endpoint');const u=new URL('https://www.googleapis.com/youtube/v3/'+endpoint);u.search=new URLSearchParams({...params,key}).toString();const r=await fetch(u,{credentials:'omit',cache:'no-store',redirect:'error',referrerPolicy:'strict-origin-when-cross-origin',signal});const d=await r.json();if(!r.ok){const e=new Error('API');e.http=r.status;const reason=d?.error?.errors?.[0]?.reason||d?.error?.status||'unknown';e.reason=/^[A-Za-z0-9_]{1,100}$/.test(reason)?reason:'unknown';throw e;}if(!Array.isArray(d.items))throw Error('items');return d;}
+function openPlayer(video,detail){if(!enabled()||!idOK(video.id)||detail?.status?.madeForKids!==false||detail?.status?.embeddable!==true||detail?.status?.privacyStatus!=='public')return;stopPlayer();const f=document.createElement('iframe');const u=new URL('https://www.youtube.com/embed/'+video.id);u.search=new URLSearchParams({autoplay:'0',controls:'1',origin:location.origin,playsinline:'1'});f.className='video';f.title='YouTube – '+video.title;f.src=u.href;f.referrerPolicy='strict-origin-when-cross-origin';f.allow='encrypted-media; fullscreen; picture-in-picture';f.allowFullscreen=true;$('playerTitle').textContent=video.title;$('watchLink').href='https://www.youtube.com/watch?v='+video.id;$('player').append(f);$('playerPanel').hidden=false;$('playerPanel').scrollIntoView({block:'start',behavior:'smooth'});}
+function render(items,details){const list=$('results');list.replaceChildren();for(const v of items){const d=details.get(v.id);const card=document.createElement('article');card.className='result';const label=document.createElement('div');label.className='source';label.textContent='YouTube';card.append(label);const url=thumbURL(v.thumb);if(url){const img=document.createElement('img');img.alt='Ảnh thu nhỏ của video';img.src=url;img.loading='lazy';img.referrerPolicy='strict-origin-when-cross-origin';card.append(img);}const h=document.createElement('h3');h.textContent=v.title;const channel=document.createElement('p');channel.className='muted';channel.textContent=v.channel;const meta=document.createElement('small');meta.textContent='Thời lượng: '+formatDuration(d?.contentDetails?.duration)+' · Lượt xem: '+formatViews(d?.statistics?.viewCount)+(v.date?' · '+v.date:'');const controls=document.createElement('div');controls.className='toolbar';const watch=document.createElement('a');watch.className='action';watch.href='https://www.youtube.com/watch?v='+v.id;watch.target='_blank';watch.rel='noopener noreferrer';watch.textContent='Mở trên YouTube';if(d?.status?.madeForKids===false&&d?.status?.embeddable===true&&d?.status?.privacyStatus==='public'){const play=document.createElement('button');play.className='primary';play.type='button';play.textContent='Xem tại đây';play.onclick=()=>openPlayer(v,d);controls.append(play);}else{const note=document.createElement('small');note.textContent='Mở trên YouTube (không nhúng video này).';card.append(note);}controls.append(watch);card.append(h,channel,meta,controls);list.append(card);}}
+function searchParams(){const q=$('query').value.trim();if(!q)return null;const p={part:'snippet',type:'video',maxResults:'10',regionCode:'VN',relevanceLanguage:'vi',safeSearch:'moderate',q,order:$('order').value,videoDuration:$('duration').value};if($('category').value==='music')p.videoCategoryId='10';return p;}
+async function run(token='',newSearch=true){if(!enabled()||busy)return;const key=$('key').value.trim();if(!key){status('Nhập API Key.', 'bad');return;}const p=newSearch?searchParams():sessionSearch;if(!p){status('Nhập tên bài hát hoặc ca sĩ.', 'bad');return;}const n=++seq;busy=true;stopPlayer();prevToken=nextToken='';$('results').replaceChildren();$('resultInfo').textContent='Đang tìm...';status('Đang gọi YouTube Data API...');refresh();controller=new AbortController();const c=controller;const timeout=setTimeout(()=>c.abort(),25000);calls++;$('quota').textContent='Lượt tìm phiên này: '+calls;
+try{const data=await api('search',{...p,...(token?{pageToken:token}:{})},key,c.signal);if(n!==seq)return;const seen=new Set(),items=[];for(const x of data.items.slice(0,10)){const id=x?.id?.videoId;if(!idOK(id)||seen.has(id))continue;seen.add(id);const s=x.snippet||{};items.push({id,title:getText(s.title,'Không có tiêu đề'),channel:getText(s.channelTitle,'Không rõ kênh'),thumb:s.thumbnails?.medium?.url||s.thumbnails?.default?.url,date:typeof s.publishedAt==='string'&&/^\d{4}-\d{2}-\d{2}/.test(s.publishedAt)?s.publishedAt.slice(0,10):''});}
+const details=new Map();let warning='';if(items.length){try{const detail=await api('videos',{part:'status,contentDetails,statistics',id:items.map(x=>x.id).join(',')},key,c.signal);if(n!==seq)return;for(const d of detail.items){if(seen.has(d?.id))details.set(d.id,d);}}catch(e){if(n!==seq)return;warning='\nKhông lấy được thông tin chi tiết: '+errorText(e)+' Chỉ mở video trên YouTube.';}}
+if(n!==seq)return;sessionSearch=p;prevToken=typeof data.prevPageToken==='string'?data.prevPageToken:'';nextToken=typeof data.nextPageToken==='string'?data.nextPageToken:'';render(items,details);$('resultInfo').textContent=items.length+' video · '+p.q;status('HTTP 200 – YOUTUBE SEARCH PASS · '+items.length+' kết quả'+warning,warning?'muted':'good');if(!items.length)$('results').textContent='Không có video phù hợp. Thử đổi từ khóa hoặc bộ lọc.';
+}catch(e){if(n!==seq)return;sessionSearch=null;$('resultInfo').textContent='Tìm kiếm chưa thành công.';status(errorText(e),'bad');}finally{clearTimeout(timeout);if(n===seq){controller=null;busy=false;refresh();}}}
+$('searchForm').onsubmit=e=>{e.preventDefault();run();};$('next').onclick=()=>{const token=nextToken;if(token)run(token,false);};$('prev').onclick=()=>{const token=prevToken;if(token)run(token,false);};refresh();
+</script></body></html>
