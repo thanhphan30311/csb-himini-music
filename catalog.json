@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "catalog_id": "csb-himini-music",
-  "revision": 2,
+  "revision": 3,
   "tracks": [
     {
       "id": "usuan1400037",
@@ -86,6 +86,44 @@
       "license_url": "https://creativecommons.org/licenses/by/4.0/",
       "credit": "Local Forecast - Kevin MacLeod (incompetech.com); CC BY 4.0; unchanged recording.",
       "duration_seconds": 165
+    },
+    {
+      "id": "vn-thanh-nien-lam-theo-loi-bac",
+      "title": "Thanh niên làm theo lời Bác",
+      "artist": "Không rõ người trình bày",
+      "genre": "Nhạc Việt - nghi lễ",
+      "tags": [
+        "Thanh niên làm theo lời Bác",
+        "Nhạc thanh niên",
+        "Có lời",
+        "Hoàng Hòa"
+      ],
+      "kind": "direct_mp3",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/d/db/Thanh_ni%C3%AAn_l%C3%A0m_theo_l%E1%BB%9Di_B%C3%A1c_(c%C3%B3_l%E1%BB%9Di).ogg/Thanh_ni%C3%AAn_l%C3%A0m_theo_l%E1%BB%9Di_B%C3%A1c_(c%C3%B3_l%E1%BB%9Di).ogg.mp3",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Thanh_ni%C3%AAn_l%C3%A0m_theo_l%E1%BB%9Di_B%C3%A1c_(c%C3%B3_l%E1%BB%9Di).ogg",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "credit": "Hoàng Hòa (sáng tác); CD Nhạc nghi lễ, NXB Âm nhạc (DIHAVINA), 2008. Người trình bày chưa rõ. Nguồn Wikimedia Commons; CC BY-SA 4.0 theo trang nguồn; bản chuyển mã MP3 của Commons.",
+      "duration_seconds": 61
+    },
+    {
+      "id": "vn-cung-nhau-ta-di-len",
+      "title": "Cùng nhau ta đi lên",
+      "artist": "Đoàn Nghi lễ Quân đội",
+      "genre": "Nhạc Việt - nghi lễ",
+      "tags": [
+        "Đội ca",
+        "Cùng nhau đi lên",
+        "Nhạc đội",
+        "Phong Nhã"
+      ],
+      "kind": "direct_mp3",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/c/c4/Cung_nhau_ta_di_len_-_Nghi_le.ogg/Cung_nhau_ta_di_len_-_Nghi_le.ogg.mp3",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Cung_nhau_ta_di_len_-_Nghi_le.ogg",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "credit": "Phong Nhã (sáng tác); Đoàn Nghi lễ Quân đội (trình bày); CD Nhạc nghi lễ, NXB Âm nhạc (DIHAVINA), 2008. Nguồn Wikimedia Commons; CC BY-SA 4.0 theo trang nguồn; bản chuyển mã MP3 của Commons.",
+      "duration_seconds": 42
     }
   ]
 }
